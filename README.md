@@ -1,18 +1,12 @@
 # 🚀 Acoustic Vehicle Detection & Classification System (AVDCS)
 
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yoo030626-cloud.Acoustic-Vehicle-Detection-and-Classification-System)
+
+
+
 > Real-Time AI-Powered Vehicle Detection, Classification, and Monitoring using Acoustic Signatures
 
 ![Banner](docs/images/banner.png)
-
-![GitHub stars](https://img.shields.io/github/stars/USERNAME/AVDCS?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/USERNAME/AVDCS?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/USERNAME/AVDCS?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.x-red?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=USERNAME.AVDCS)
 
 ---
 
