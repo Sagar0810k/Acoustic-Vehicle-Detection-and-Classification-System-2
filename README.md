@@ -25,6 +25,12 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yoo030626-cloud.Acoustic-Vehicle-Detection-and-Classification-System)
+
+![Repo Stats](https://github-readme-stats.vercel.app/api/pin/?username=yoo030626-cloud&repo=Acoustic-Vehicle-Detection-and-Classification-System)
+
+![Top Language](https://github-readme-stats.vercel.app/api/top-langs/?username=yoo030626-cloud&layout=compact)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yoo030626-cloud&show_icons=true)
 ---
 
 # 📖 Overview
