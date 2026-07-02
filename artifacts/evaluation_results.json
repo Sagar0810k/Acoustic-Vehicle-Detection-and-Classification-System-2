@@ -1,0 +1,68 @@
+{
+  "overall_accuracy": 0.9682651622002821,
+  "classification_report": {
+    "Airplane": {
+      "precision": 0.9789473684210527,
+      "recall": 0.9207920792079208,
+      "f1-score": 0.9489795918367347,
+      "support": 101.0
+    },
+    "Bicycle": {
+      "precision": 0.9789473684210527,
+      "recall": 1.0,
+      "f1-score": 0.9893617021276596,
+      "support": 93.0
+    },
+    "Bus": {
+      "precision": 1.0,
+      "recall": 0.9905362776025236,
+      "f1-score": 0.9952456418383518,
+      "support": 634.0
+    },
+    "Car": {
+      "precision": 0.9444444444444444,
+      "recall": 1.0,
+      "f1-score": 0.9714285714285714,
+      "support": 34.0
+    },
+    "Helicopter": {
+      "precision": 0.8360655737704918,
+      "recall": 0.9622641509433962,
+      "f1-score": 0.8947368421052632,
+      "support": 53.0
+    },
+    "Motorcycle": {
+      "precision": 0.8494623655913979,
+      "recall": 0.9753086419753086,
+      "f1-score": 0.9080459770114943,
+      "support": 81.0
+    },
+    "Train": {
+      "precision": 0.9972222222222222,
+      "recall": 0.9373368146214099,
+      "f1-score": 0.9663526244952894,
+      "support": 383.0
+    },
+    "Truck": {
+      "precision": 0.72,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.8089887640449438,
+      "support": 39.0
+    },
+    "accuracy": 0.9682651622002821,
+    "macro avg": {
+      "precision": 0.9131361678588327,
+      "recall": 0.9636643609284352,
+      "f1-score": 0.9353924643610385,
+      "support": 1418.0
+    },
+    "weighted avg": {
+      "precision": 0.9726099708876205,
+      "recall": 0.9682651622002821,
+      "f1-score": 0.969328828756296,
+      "support": 1418.0
+    }
+  },
+  "checkpoint_used": "/content/drive/MyDrive/vehicle_project/artifacts/best_model.h5",
+  "test_set_size": 1418
+}

@@ -1,0 +1,72 @@
+{
+  "sample_rate": 16000,
+  "clip_duration": 5.0,
+  "target_samples": 80000,
+  "n_mels": 64,
+  "n_fft": 1024,
+  "hop_length": 512,
+  "batch_size": 32,
+  "keep_classes": [
+    "Airplane",
+    "Bics",
+    "bus",
+    "Cars",
+    "Helicopter",
+    "Motocycles",
+    "Train",
+    "Truck"
+  ],
+  "class_to_idx": {
+    "Airplane": 0,
+    "Bics": 1,
+    "bus": 2,
+    "Cars": 3,
+    "Helicopter": 4,
+    "Motocycles": 5,
+    "Train": 6,
+    "Truck": 7
+  },
+  "idx_to_class": {
+    "0": "Airplane",
+    "1": "Bics",
+    "2": "bus",
+    "3": "Cars",
+    "4": "Helicopter",
+    "5": "Motocycles",
+    "6": "Train",
+    "7": "Truck"
+  },
+  "display_names": {
+    "bus": "Bus",
+    "Bics": "Bicycle",
+    "Cars": "Car",
+    "Motocycles": "Motorcycle",
+    "Truck": "Truck",
+    "Airplane": "Airplane",
+    "Helicopter": "Helicopter",
+    "Train": "Train"
+  },
+  "idx_to_display": {
+    "0": "Airplane",
+    "1": "Bicycle",
+    "2": "Bus",
+    "3": "Car",
+    "4": "Helicopter",
+    "5": "Motorcycle",
+    "6": "Train",
+    "7": "Truck"
+  },
+  "norm_mean": -34.42757797241211,
+  "norm_std": 14.291687965393066,
+  "model_filename": "vehicle_crnn.keras",
+  "model_filename_h5": "vehicle_crnn.h5",
+  "spec_time_frames": 157,
+  "input_shape": [
+    64,
+    157,
+    1
+  ],
+  "num_classes": 8,
+  "export_date": "2026-06-29 12:04:43",
+  "test_accuracy": 0.9682651622002821
+}
