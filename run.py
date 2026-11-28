@@ -1,14 +1,4 @@
-"""
-Single entry point for AVDCS.
 
-Starts the FastAPI backend (uvicorn) and the Streamlit frontend as two
-subprocesses, waits for the backend to become healthy, then opens the
-frontend. Ctrl+C stops both cleanly.
-
-Usage:
-    python run.py
-    python run.py --backend-port 8000 --frontend-port 8501
-"""
 
 from __future__ import annotations
 
